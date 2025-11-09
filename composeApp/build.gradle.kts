@@ -39,6 +39,8 @@ kotlin {
         jvmMain.dependencies {
             implementation(compose.desktop.currentOs)
             implementation(libs.kotlinx.coroutinesSwing)
+            implementation(libs.bcpkix.jdk18on)
+            implementation(libs.bcprov.jdk18on)
         }
     }
 }
